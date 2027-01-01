@@ -4,6 +4,11 @@ updates:
     directory: '/'
     schedule:
       interval: 'weekly'
+    ignore:
+      # Stay on sass 1.x for now, like the other repos.
+      - dependency-name: 'sass'
+        update-types:
+          - 'version-update:semver-major'
     groups:
       dev-dependencies:
         patterns:
